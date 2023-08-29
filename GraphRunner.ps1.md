@@ -7,7 +7,7 @@ To get started, import GraphRunner into a new PowerShell session.
 Import-Module .\GraphRunner.ps1
 ```
 
-Getting Started
+[Getting Started](https://github.com/dafthack/GraphRunner/wiki/Getting-Started)
 
 Recon & Enumeration Modules
 
