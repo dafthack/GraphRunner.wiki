@@ -40,7 +40,7 @@ Tokens         - Pass the $tokens global variable after authenticating to this p
 OutFile        - A file to output the results to
 ```
 ```PowerShell
-Get-AzureADUsers -$Tokens $tokens -OutFile users.txt
+Get-AzureADUsers -Tokens $tokens -OutFile users.txt
 ```
 
 #### Get-SecurityGroups
