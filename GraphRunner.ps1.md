@@ -6,7 +6,10 @@ Import-Module .\GraphRunner.ps1
 ```
 
 Getting Started
+
 Recon & Enumeration Modules
+
 Persistence Modules
+
 Pillage Modules
 
