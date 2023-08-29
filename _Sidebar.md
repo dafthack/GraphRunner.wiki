@@ -8,6 +8,8 @@
 
     * [Persistence Modules](https://github.com/dafthack/GraphRunner/wiki/Persistence-Modules)
 
+    * [Pillage Modules](https://github.com/dafthack/GraphRunner/wiki/Pillage-Modules)
+
   * [GraphRunnerGUI.html](https://github.com/dafthack/GraphRunner/wiki/GraphRunnerGUI.html)
 
   * [PHPRedirector](https://github.com/dafthack/GraphRunner/wiki/PHPRedirector)
