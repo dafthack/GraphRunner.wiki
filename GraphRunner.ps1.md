@@ -13,5 +13,5 @@ Import-Module .\GraphRunner.ps1
 
 [Persistence Modules](https://github.com/dafthack/GraphRunner/wiki/Persistence-Modules)
 
-Pillage Modules
+[Pillage Modules](https://github.com/dafthack/GraphRunner/wiki/Pillage-Modules)
 
