@@ -11,7 +11,7 @@ Import-Module .\GraphRunner.ps1
 
 [Recon & Enumeration Modules](https://github.com/dafthack/GraphRunner/wiki/Recon-&-Enumeration-Modules)
 
-Persistence Modules
+[Persistence Modules](https://github.com/dafthack/GraphRunner/wiki/Persistence-Modules)
 
 Pillage Modules
 
