@@ -1,6 +1,8 @@
-## Welcome to the GraphRunner wiki!
+Welcome to the GraphRunner wiki!
 
 GraphRunner is a toolkit for working with a Microsoft Azure account. It contains various tools for accessing and manipulating data within a tenant and user account. 
+
+***
 
 There are three separate parts to GraphRunner:
 ### GraphRunner.ps1
