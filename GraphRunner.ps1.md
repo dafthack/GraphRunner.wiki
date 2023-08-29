@@ -9,7 +9,7 @@ Import-Module .\GraphRunner.ps1
 
 [Getting Started](https://github.com/dafthack/GraphRunner/wiki/Getting-Started)
 
-Recon & Enumeration Modules
+[Recon & Enumeration Modules]([Recon & Enumeration Modules](https://github.com/dafthack/GraphRunner/wiki/Recon-&-Enumeration-Modules))
 
 Persistence Modules
 
