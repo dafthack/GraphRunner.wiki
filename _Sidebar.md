@@ -6,6 +6,8 @@
 
     * [Recon & Enumeration Modules](https://github.com/dafthack/GraphRunner/wiki/Recon-&-Enumeration-Modules)
 
+    * [Persistence Modules](https://github.com/dafthack/GraphRunner/wiki/Persistence-Modules)
+
   * [GraphRunnerGUI.html](https://github.com/dafthack/GraphRunner/wiki/GraphRunnerGUI.html)
 
   * [PHPRedirector](https://github.com/dafthack/GraphRunner/wiki/PHPRedirector)
