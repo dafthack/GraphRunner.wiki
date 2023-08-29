@@ -9,9 +9,28 @@ Import-Module .\GraphRunner.ps1
 
 [Getting Started](https://github.com/dafthack/GraphRunner/wiki/Getting-Started)
 
+* Get-GraphTokens - 
+* Refresh-GraphTokens - 
+* Get-AzureAppTokens - 
+* Refresh-AzureAppTokens -
+* Check-MSGraphAccess -
+* Invoke-AutoOAuthFlow -
+
 [Recon & Enumeration Modules](https://github.com/dafthack/GraphRunner/wiki/Recon-&-Enumeration-Modules)
+
+* Invoke-GraphRecon - 
+* Invoke-DumpCAPS - 
+* Invoke-DumpApps - 
+* Get-AzureADUsers - 
+* Get-SecurityGroups - 
+* Invoke-GraphOpenInboxFinder - 
 
 [Persistence Modules](https://github.com/dafthack/GraphRunner/wiki/Persistence-Modules)
 
+* Inject-OAuthApp - 
+* Invoke-SecurityGroupCloner - 
+* Invite-GuestUser -
+
 [Pillage Modules](https://github.com/dafthack/GraphRunner/wiki/Pillage-Modules)
 
+* Get-Inbox -
