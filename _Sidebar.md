@@ -1,3 +1,4 @@
-[Home](https://github.com/dafthack/GraphRunner/wiki)
+* [Home](https://github.com/dafthack/GraphRunner/wiki)
 
-[GraphRunner.ps1](https://github.com/dafthack/GraphRunner/wiki/GraphRunner.ps1)
+  * [GraphRunner.ps1](https://github.com/dafthack/GraphRunner/wiki/GraphRunner.ps1)
+
