@@ -34,3 +34,4 @@ Import-Module .\GraphRunner.ps1
 [Pillage Modules](https://github.com/dafthack/GraphRunner/wiki/Pillage-Modules)
 
 * Get-Inbox -
+* Invoke-UserAttributeSearch -
