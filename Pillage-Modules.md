@@ -8,9 +8,20 @@ Tokens         - Pass the $tokens global variable after authenticating to this p
 userid         - Email address of the mailbox you want to read
 ```
 ```PowerShell
-Get-Inbox -Tokens $tokens -useerid
+Get-Inbox -Tokens $tokens -userid
 ```
 
+#### Invoke-SearchMailbox
+This module uses the Graph search API to search for specific terms in emails and allows the user to download them including attachments.
+```
+--OPTIONS--
+Tokens         - Pass the $tokens global variable after authenticating to this parameter
+SearchTerm     - The term you want to search for in the mailbox
+MessageCount   - The amount of messages returned in the search results (default = 25)
+```
+```PowerShell
+Invoke-SearchMailbox -Tokens $tokens -SearchTerm "password" -MessageCount 40
+```
 
 #### Invoke-UserAttributeSearch
 This module will query user attributes from the directory and search through them for a specific term.
