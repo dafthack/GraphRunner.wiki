@@ -23,7 +23,7 @@ MessageCount   - The amount of messages returned in the search results (default 
 Invoke-SearchMailbox -Tokens $tokens -SearchTerm "password" -MessageCount 40
 ```
 
-#### Invoke-UserAttributeSearch
+#### Invoke-SearchUserAttributes
 This module will query user attributes from the directory and search through them for a specific term.
 ```
 --OPTIONS--
@@ -31,5 +31,5 @@ Tokens         - Pass the $tokens global variable after authenticating to this p
 SearchTerm     - The term you want to search across user attributes
 ```
 ```PowerShell
-Invoke-UserAttributeSearch -Tokens $tokens -SearchTerm "password"
+Invoke-SearchUserAttributes -Tokens $tokens -SearchTerm "password"
 ```
