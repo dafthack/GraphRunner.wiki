@@ -14,4 +14,4 @@
 
   * [PHPRedirector](https://github.com/dafthack/GraphRunner/wiki/PHPRedirector)
 
-* [Credits & Acknoledgements](https://github.com/dafthack/GraphRunner/wiki/Credits-&-Acknowledgements)
+* [Credits & Acknowledgements](https://github.com/dafthack/GraphRunner/wiki/Credits-&-Acknowledgements)
