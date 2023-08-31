@@ -23,6 +23,18 @@ MessageCount   - The amount of messages returned in the search results (default 
 Invoke-SearchMailbox -Tokens $tokens -SearchTerm "password" -MessageCount 40
 ```
 
+#### Invoke-SearchSharePointAndOneDrive
+This module uses the Graph search API to search for specific terms in all SharePoint and OneDrive drives available to the logged in user. It prompts the user which files they want to download.
+```
+--OPTIONS--
+Tokens         - Pass the $tokens global variable after authenticating to this parameter
+SearchTerm     - The term you want to search for. This accepts KQL queries so you can use terms like "filetype", "content", and more.
+MessageCount   - The amount of files returned in the search results (default = 25)
+```
+```PowerShell
+Invoke-SearchSharePointAndOneDrive -Tokens $tokens -SearchTerm 'password filetype:xlsx'
+```
+
 #### Invoke-SearchUserAttributes
 This module will query user attributes from the directory and search through them for a specific term.
 ```
