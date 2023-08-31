@@ -35,4 +35,5 @@ Import-Module .\GraphRunner.ps1
 
 * Get-Inbox -
 * Invoke-SearchMailbox -
-* Invoke-UserAttributeSearch -
+* Invoke-SearchSharePointAndOneDrive - 
+* Invoke-SearchUserAttributes -
