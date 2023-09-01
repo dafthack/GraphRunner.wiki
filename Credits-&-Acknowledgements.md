@@ -12,3 +12,7 @@ There has been a great deal of research into leveraging Microsoft APIs for offen
 [O365-Attack-Toolkit](https://github.com/mdsecactivebreach/o365-attack-toolkit) by [MDSec](https://twitter.com/MDSecLabs)
 
 [365-Stealer](https://github.com/AlteredSecurity/365-Stealer) by [Altered Security](https://twitter.com/AlteredSecurity)
+
+[Snaffler](https://github.com/SnaffCon/Snaffler) by [mikeloss](https://twitter.com/mikeloss) and [sh3r4_hax](https://twitter.com/sh3r4_hax)
+
+[SnaffPoint](https://github.com/nheiniger/SnaffPoint) by [nheiniger](https://twitter.com/NicolasHeiniger)
