@@ -6,7 +6,7 @@ To get started, import GraphRunner into a new PowerShell session.
 ```PowerShell
 Import-Module .\GraphRunner.ps1
 ```
-
+****
 [Getting Started](https://github.com/dafthack/GraphRunner/wiki/Getting-Started)
 
 * **Get-GraphTokens** - Authenticate as a user to Microsoft Graph
@@ -36,4 +36,5 @@ Import-Module .\GraphRunner.ps1
 * **Get-Inbox** - Gets inbox items
 * **Invoke-SearchMailbox** - Has the ability to do deep searches across a user’s mailbox and can export messages
 * **Invoke-SearchSharePointAndOneDrive** - Search across all SharePoint sites and OneDrive drives visible to the user
-* **Invoke-SearchUserAttributes** - Search for terms across all user attributes in a directory ****
+* **Invoke-SearchUserAttributes** - Search for terms across all user attributes in a directory
+
