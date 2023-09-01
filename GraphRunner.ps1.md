@@ -7,7 +7,7 @@ To get started, import GraphRunner into a new PowerShell session.
 Import-Module .\GraphRunner.ps1
 ```
 ****
-[Getting Started](https://github.com/dafthack/GraphRunner/wiki/Getting-Started)
+[Authentication](https://github.com/dafthack/GraphRunner/wiki/Authentication)
 
 * **Get-GraphTokens** - Authenticate as a user to Microsoft Graph
 * **Refresh-GraphTokens** - Use a refresh token to obtain new access tokens
