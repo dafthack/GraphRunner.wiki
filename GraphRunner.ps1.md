@@ -10,11 +10,11 @@ Import-Module .\GraphRunner.ps1
 [Authentication](https://github.com/dafthack/GraphRunner/wiki/Authentication)
 
 * **Get-GraphTokens** - Authenticate as a user to Microsoft Graph
-* **Refresh-GraphTokens** - Use a refresh token to obtain new access tokens
+* **Invoke-RefreshGraphTokens** - Use a refresh token to obtain new access tokens
 * **Get-AzureAppTokens** - Complete OAuth flow as an app to obtain access tokens
-* **Refresh-AzureAppTokens** - Use a refresh token and app credentials to refresh a token
+* **Invoke-RefreshAzureAppTokens** - Use a refresh token and app credentials to refresh a token
 * **Invoke-AutoOAuthFlow** - Automates OAuth flow by standing up a web server and listening for auth code
-* **Check-MSGraphAccess** - Check if tokens are valid
+* **Invoke-CheckAccess** - Check if tokens are valid
 
 [Recon & Enumeration Modules](https://github.com/dafthack/GraphRunner/wiki/Recon-&-Enumeration-Modules)
 
@@ -29,7 +29,7 @@ Import-Module .\GraphRunner.ps1
 
 * **Invoke-InjectOAuthApp** - Injects an app registration into the tenant
 * **Invoke-SecurityGroupCloner** - Clones a security group while using an identical name and member list but can inject another user as well
-* **Invite-GuestUser** - Invites a guest user to the tenant
+* **Invoke-InviteGuest** - Invites a guest user to the tenant
 
 [Pillage Modules](https://github.com/dafthack/GraphRunner/wiki/Pillage-Modules)
 
