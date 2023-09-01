@@ -27,7 +27,7 @@ Import-Module .\GraphRunner.ps1
 
 [Persistence Modules](https://github.com/dafthack/GraphRunner/wiki/Persistence-Modules)
 
-* **Inject-OAuthApp** - Injects an app registration into the tenant
+* **Invoke-InjectOAuthApp** - Injects an app registration into the tenant
 * **Invoke-SecurityGroupCloner** - Clones a security group while using an identical name and member list but can inject another user as well
 * **Invite-GuestUser** - Invites a guest user to the tenant
 
