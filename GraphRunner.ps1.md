@@ -9,31 +9,31 @@ Import-Module .\GraphRunner.ps1
 
 [Getting Started](https://github.com/dafthack/GraphRunner/wiki/Getting-Started)
 
-* Get-GraphTokens - 
-* Refresh-GraphTokens - 
-* Get-AzureAppTokens - 
-* Refresh-AzureAppTokens -
-* Check-MSGraphAccess -
-* Invoke-AutoOAuthFlow -
+* **Get-GraphTokens** - Authenticate as a user to Microsoft Graph
+* **Refresh-GraphTokens** - Use a refresh token to obtain new access tokens
+* **Get-AzureAppTokens** - Complete OAuth flow as an app to obtain access tokens
+* **Refresh-AzureAppTokens** - Use a refresh token and app credentials to refresh a token
+* **Check-MSGraphAccess** - Check if tokens are valid
+* **Invoke-AutoOAuthFlow** - Automates OAuth flow by standing up a web server and listening for auth code
 
 [Recon & Enumeration Modules](https://github.com/dafthack/GraphRunner/wiki/Recon-&-Enumeration-Modules)
 
-* Invoke-GraphRecon - 
-* Invoke-DumpCAPS - 
-* Invoke-DumpApps - 
-* Get-AzureADUsers - 
-* Get-SecurityGroups - 
-* Invoke-GraphOpenInboxFinder - 
+* **Invoke-GraphRecon** - Performs general recon for org info, user settings, directory sync settings, etc
+* **Invoke-DumpCAPS** - Gets conditional access policies
+* **Invoke-DumpApps** - Gets app registrations and external enterprise apps along with consent and scope info
+* **Get-AzureADUsers** - Gets user directory 
+* **Get-SecurityGroups** - Gets security groups and members
+* **Invoke-GraphOpenInboxFinder** - Checks each user’s inbox in a list to see if they are readable
 
 [Persistence Modules](https://github.com/dafthack/GraphRunner/wiki/Persistence-Modules)
 
-* Inject-OAuthApp - 
-* Invoke-SecurityGroupCloner - 
-* Invite-GuestUser -
+* **Inject-OAuthApp** - Injects an app registration into the tenant
+* **Invoke-SecurityGroupCloner** - Clones a security group while using an identical name and member list but can inject another user as well
+* **Invite-GuestUser** - Invites a guest user to the tenant
 
 [Pillage Modules](https://github.com/dafthack/GraphRunner/wiki/Pillage-Modules)
 
-* Get-Inbox -
-* Invoke-SearchMailbox -
-* Invoke-SearchSharePointAndOneDrive - 
-* Invoke-SearchUserAttributes -
+* **Get-Inbox** - Gets inbox items
+* **Invoke-SearchMailbox** - Has the ability to do deep searches across a user’s mailbox and can export messages
+* **Invoke-SearchSharePointAndOneDrive** - Search across all SharePoint sites and OneDrive drives visible to the user
+* **Invoke-SearchUserAttributes** - Search for terms across all user attributes in a directory ****
