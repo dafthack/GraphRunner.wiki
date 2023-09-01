@@ -1,6 +1,4 @@
-# Getting Started
-
-### Authentication
+# Authentication
 
 #### Get-GraphTokens
 A good place to start is to authenticate with the Get-GraphTokens module. This module will launch a device-code login, allowing you to authenticate the session from a browser session. Access and refresh tokens will be written to the global $tokens variable. To use them with other GraphRunner modules use the Tokens flag (Example. Invoke-DumpApps -Tokens $tokens)
