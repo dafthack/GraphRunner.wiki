@@ -4,7 +4,7 @@ GraphRunner is a post-exploitation toolkit for working with a Microsoft Entra ID
 
 ***
 
-There are three separate parts to GraphRunner:
+There are three separate pieces to GraphRunner:
 ### [GraphRunner.ps1](https://github.com/dafthack/GraphRunner/wiki/GraphRunner.ps1)
 A PowerShell script containing a number of modules for post-compromise recon, persistence, and pillaging of an account.
 
