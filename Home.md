@@ -1,6 +1,6 @@
 # Welcome to the GraphRunner wiki!
 
-GraphRunner is a post-exploitation toolkit for working with a Microsoft Entra ID (Azure AD) account. It contains various tools for accessing and manipulating data within the tenant. 
+GraphRunner is a post-exploitation toolset for working with a Microsoft Entra ID (Azure AD) account. It contains various tools for accessing and manipulating data within the tenant. 
 
 ***
 
