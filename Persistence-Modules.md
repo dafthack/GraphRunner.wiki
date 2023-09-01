@@ -24,7 +24,7 @@ Tokens         - Pass the $tokens global variable after authenticating to this p
 Invoke-SecurityGroupCloner -Tokens $tokens
 ```
 
-#### Invite-GuestUser
+#### Invoke-InviteGuest
 
 ```
 --OPTIONS--
@@ -36,5 +36,5 @@ SendInvitationMessage - Option to send an email to the invited user or not
 CustomMessageBody     - Change the message body sent in the invite
 ```
 ```PowerShell
-Invite-GuestUser -Tokens $tokens -DisplayName "Lord Voldemort" -EmailAddress "iamlordvoldemort@31337schoolofhackingandwizardry.com"
+Invoke-InviteGuest -Tokens $tokens -DisplayName "Lord Voldemort" -EmailAddress "iamlordvoldemort@31337schoolofhackingandwizardry.com"
 ```
