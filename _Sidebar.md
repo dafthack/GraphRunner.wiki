@@ -2,7 +2,7 @@
 
   * [GraphRunner.ps1](https://github.com/dafthack/GraphRunner/wiki/GraphRunner.ps1)
 
-    * [Getting Started](https://github.com/dafthack/GraphRunner/wiki/Getting-Started)
+    * [Authentication](https://github.com/dafthack/GraphRunner/wiki/Authentication)
 
     * [Recon & Enumeration Modules](https://github.com/dafthack/GraphRunner/wiki/Recon-&-Enumeration-Modules)
 
