@@ -30,6 +30,7 @@ Import-Module .\GraphRunner.ps1
 * **Invoke-InjectOAuthApp** - Injects an app registration into the tenant
 * **Invoke-SecurityGroupCloner** - Clones a security group while using an identical name and member list but can inject another user as well
 * **Invoke-InviteGuest** - Invites a guest user to the tenant
+* **Invoke-DeleteOAuthApp** - Delete an OAuth App
 
 [Pillage Modules](https://github.com/dafthack/GraphRunner/wiki/Pillage-Modules)
 
