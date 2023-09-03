@@ -49,7 +49,7 @@ Invoke-SearchUserAttributes -Tokens $tokens -SearchTerm "password"
 ```
 
 #### Get-Inbox
-This module will pull the latest emails from the inbox of a particular user.
+This module will pull the latest emails from the inbox of a particular user. NOTE: This is the module you want to use if you are reading mail from a shared mailbox.
 ```
 --OPTIONS--
 Tokens         - Pass the $tokens global variable after authenticating to this parameter
