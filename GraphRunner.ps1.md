@@ -34,8 +34,11 @@ Import-Module .\GraphRunner.ps1
 
 [Pillage Modules](https://github.com/dafthack/GraphRunner/wiki/Pillage-Modules)
 
-* **Get-Inbox** - Gets inbox items
-* **Invoke-SearchMailbox** - Has the ability to do deep searches across a user’s mailbox and can export messages
 * **Invoke-SearchSharePointAndOneDrive** - Search across all SharePoint sites and OneDrive drives visible to the user
+* **Invoke-SearchMailbox** - Has the ability to do deep searches across a user’s mailbox and can export messages
+* **Invoke-SearchTeams** - Can search all Teams messages in all channels that are readable by the current user.
 * **Invoke-SearchUserAttributes** - Search for terms across all user attributes in a directory
+* **Get-Inbox** - Gets inbox items
 
+Invoke-GraphRunner Module
+Runs Invoke-GraphRecon, Get-AzureADUsers, Get-SecurityGroups, Invoke-DumpCAPS, Invoke-DumpApps, and then uses the default_detectors.json file to search with Invoke-SearchMailbox, Invoke-SearchSharePointAndOneDrive, and Invoke-SearchTeams.
