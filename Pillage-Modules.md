@@ -34,6 +34,7 @@ This module uses the Substrate search API to search for specific terms in Teams 
 Tokens         - Pass the $tokens global variable after authenticating to this parameter
 SearchTerm     - The term you want to search for in Teams messages
 ResultSize     - The amount of messages returned in the search results (default = 50)
+OutFile        - File to output the results of the search to
 ```
 ```PowerShell
 Invoke-SearchTeams -Tokens $tokens -SearchTerm "password" -ResultSize 100
