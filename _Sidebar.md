@@ -10,6 +10,8 @@
 
     * [Pillage Modules](https://github.com/dafthack/GraphRunner/wiki/Pillage-Modules)
 
+    * [Invoke-GraphRunner Module](https://github.com/dafthack/GraphRunner/wiki/Invoke%E2%80%90GraphRunner)
+
   * [GraphRunnerGUI.html](https://github.com/dafthack/GraphRunner/wiki/GraphRunnerGUI.html)
 
   * [PHPRedirector](https://github.com/dafthack/GraphRunner/wiki/PHPRedirector)
