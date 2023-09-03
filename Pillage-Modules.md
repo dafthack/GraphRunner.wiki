@@ -7,6 +7,8 @@ This module uses the Graph search API to search for specific terms in emails and
 Tokens         - Pass the $tokens global variable after authenticating to this parameter
 SearchTerm     - The term you want to search for in the mailbox
 MessageCount   - The amount of messages returned in the search results (default = 25)
+OutFile        - File to output a list of emails to
+PageResults    - Enables paging to page through results
 ```
 ```PowerShell
 Invoke-SearchMailbox -Tokens $tokens -SearchTerm "password" -MessageCount 40
