@@ -18,7 +18,8 @@ This module uses the Graph search API to search for specific terms in all ShareP
 --OPTIONS--
 Tokens         - Pass the $tokens global variable after authenticating to this parameter
 SearchTerm     - The term you want to search for. This accepts KQL queries so you can use terms like "filetype", "content", and more.
-MessageCount   - The amount of files returned in the search results (default = 25)
+ResultCount    - The amount of files returned in the search results (default = 25)
+PageResults    - Using paging it will return all possible results for a search term
 ```
 ```PowerShell
 Invoke-SearchSharePointAndOneDrive -Tokens $tokens -SearchTerm 'password filetype:xlsx'
@@ -56,4 +57,17 @@ userid         - Email address of the mailbox you want to read
 ```
 ```PowerShell
 Get-Inbox -Tokens $tokens -userid
+```
+
+### Supplemental Modules
+#### Invoke-DriveFileDownload
+If you want to download individual files from SharePoint and OneDrive you can use the DriveID & ItemID output with the Invoke-SearchSharePointAndOneDrive module. 
+```
+--OPTIONS--
+Tokens         - Pass the $tokens global variable after authenticating to this parameter
+DriveItemIDs   - A combined value of the drive ID and item ID separated by a colon like this: "b!wDDN4DNGFFufSAEEN8TO3FEfeD9gdE3fm2O_-kGSapywefT_je-ghthhilmtycsZ\:01AVEVEP23EJ43DPEVEGEF7IZ6YEFEF222"
+Filename       - The filename you want to download the file to
+```
+```PowerShell
+Invoke-DriveFileDownload -Tokens $tokens -FileName "Passwords.docx" -DriveItemIDs "b!wDDN4DNGFFufSAEEN8TO3FEfeD9gdE3fm2O_-kGSapywefT_je-ghthhilmtycsZ\:01AVEVEP23EJ43DPEVEGEF7IZ6YEFEF222"
 ```
