@@ -54,9 +54,11 @@ This module will pull the latest emails from the inbox of a particular user. NOT
 --OPTIONS--
 Tokens         - Pass the $tokens global variable after authenticating to this parameter
 userid         - Email address of the mailbox you want to read
+TotalMessages  - Default is 25, Max is 1000
+OutFile        - File to output the results to
 ```
 ```PowerShell
-Get-Inbox -Tokens $tokens -userid
+Get-Inbox -Tokens $tokens -userid deckard@tyrellcorporation.io -TotalMessages 50 -OutFile emails.csv
 ```
 
 ### Supplemental Modules
