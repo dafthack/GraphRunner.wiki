@@ -14,6 +14,16 @@
 
   * [GraphRunnerGUI.html](https://github.com/dafthack/GraphRunner/wiki/GraphRunnerGUI.html)
 
+    * [Getting Started](https://github.com/dafthack/GraphRunner/wiki/GraphRunnerGUI.html#getting-started)
+
+    * [Custom API Queries](https://github.com/dafthack/GraphRunner/wiki/GraphRunnerGUI.html#custom-api-queries)
+
+    * [Directory Functions](https://github.com/dafthack/GraphRunner/wiki/GraphRunnerGUI.html#directory)
+
+    * [Email](https://github.com/dafthack/GraphRunner/wiki/GraphRunnerGUI.html#email)
+
+    * [Teams](https://github.com/dafthack/GraphRunner/wiki/GraphRunnerGUI.html#teams)
+
   * [PHPRedirector](https://github.com/dafthack/GraphRunner/wiki/PHPRedirector)
 
 * [Credits & Acknowledgements](https://github.com/dafthack/GraphRunner/wiki/Credits-&-Acknowledgements)
