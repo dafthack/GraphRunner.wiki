@@ -25,7 +25,34 @@ The Custom API Request section gives you a place to make custom requests to the 
 
 ### Directory
 
-The directory sections provide the ability to gather users and groups from the directory.
+The directory sections provide the ability to gather users and groups from the directory. The "Export" button will create a text file of the results. Clicking on a group name will display the members of that group below.
 
-![image](https://github.com/dafthack/GraphRunner/assets/2296229/c96363f5-4560-4e2b-987b-97e6fd1da7b8)
+![image](https://github.com/dafthack/GraphRunner/assets/2296229/de6c47cd-9cae-4c76-8c05-ae57ed5d2aee)
 
+
+***
+
+### Email
+
+The "Email Viewer (Current User)" section is where you can load recent messages from the current account as well as search for specific terms. Clicking on a message will load it in an HTML email viewer below the list of emails.
+
+![image](https://github.com/dafthack/GraphRunner/assets/2296229/7cecf156-2765-41d2-8767-7a09c14c37a8)
+
+![image](https://github.com/dafthack/GraphRunner/assets/2296229/2be25b0f-2d2b-4b17-9de4-b8dda775d2ee)
+
+The "Email Viewer (Other Users)" section is where you can read mailboxes that have been shared by other users. Use this in collaboration with the Invoke-GraphOpenInboxFinder module from the GraphRunner.ps1 script to discover mailboxes that have been misconfigured in the tenant to allow other users to access them.
+
+![image](https://github.com/dafthack/GraphRunner/assets/2296229/46d5065c-ef80-4e8e-8d91-aebd5ae72a82)
+
+The "Send Email" section allows you to send emails from the current account including the ability to add attachments.
+
+![image](https://github.com/dafthack/GraphRunner/assets/2296229/b0f33959-e571-4616-b2e4-14effb9b8255)
+
+
+***
+
+### Teams
+
+The "Teams Chat Viewer (Direct Messages and Group Chat)" loads Teams chat conversations where the user is either DM'ing with someone or part of a group chat. Clicking on the conversation date box will load the recent messages from that chat. While a conversation is selected messages can be sent to that particular conversation through the "Send Message to Teams Chat" text box. 
+
+![image](https://github.com/dafthack/GraphRunner/assets/2296229/e467aed4-9066-4ae9-b253-e3ec1e0ef4b7)
