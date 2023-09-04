@@ -56,3 +56,31 @@ The "Send Email" section allows you to send emails from the current account incl
 The "Teams Chat Viewer (Direct Messages and Group Chat)" loads Teams chat conversations where the user is either DM'ing with someone or part of a group chat. Clicking on the conversation date box will load the recent messages from that chat. While a conversation is selected messages can be sent to that particular conversation through the "Send Message to Teams Chat" text box. 
 
 ![image](https://github.com/dafthack/GraphRunner/assets/2296229/e467aed4-9066-4ae9-b253-e3ec1e0ef4b7)
+
+The "Teams Chat Viewer (Org Teams)" can list out the organizational channels the user is a part of.
+
+![image](https://github.com/dafthack/GraphRunner/assets/2296229/ae4b0137-e292-43d9-90a6-5b1b7ef40422)
+
+
+***
+
+### OneDrive
+
+The "OneDrive My Files" button will load files from the current user's OneDrive file share. Folders can be navigated through and files can be downloaded here.
+
+![image](https://github.com/dafthack/GraphRunner/assets/2296229/a92b1683-7857-4b2f-8fe8-24927306fdca)
+
+The "OneDrive Shared Files" button will load files that have been shared with the user. This is commonly where files sent through Teams messages are located. 
+
+![image](https://github.com/dafthack/GraphRunner/assets/2296229/e14567a3-1609-45aa-b2fc-637510e624fe)
+
+
+***
+
+### SharePoint
+
+The SharePoint section will load the user's SharePoint documents. 
+
+![image](https://github.com/dafthack/GraphRunner/assets/2296229/e761e6eb-695e-425f-afec-ad859fd2bbbe)
+
+
