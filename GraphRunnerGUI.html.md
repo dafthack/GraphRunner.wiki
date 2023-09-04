@@ -4,7 +4,7 @@ While not as fully featured as the GraphRunner PowerShell script the HTML GUI ca
 
 ## Usage
 
-Open the GraphRunnerGUI.html file in a web browser. Once opened, input your authenticated access token into the "Access Token" field. After doing so, all functionality in the page will utilize this token during requests to the Microsoft Graph API. It's important to understand that every action against the Microsoft Graph API relies on specific permissions being scoped to the token you have. Here is a permissions reference guide: https://learn.microsoft.com/en-us/graph/permissions-reference
+Open the GraphRunnerGUI.html file in a web browser. Once opened, input your authenticated access token into the "Access Token" field. After doing so, all functionality in the page will utilize this token during requests to the Microsoft Graph API. It's important to understand that every action against the Microsoft Graph API relies on specific permissions being scoped to the token you have. When in doubt refer to this permissions reference guide: https://learn.microsoft.com/en-us/graph/permissions-reference
 
 The GUI has a "Parse Token" function that will parse your token and display the permissions that are scoped to your token.
 
