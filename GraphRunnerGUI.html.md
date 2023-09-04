@@ -9,3 +9,23 @@ Open the GraphRunnerGUI.html file in a web browser. Once opened, input your auth
 The GUI has a "Parse Token" function that will parse your token and display the permissions that are scoped to your token.
 
 ![image](https://github.com/dafthack/GraphRunner/assets/2296229/d00abd61-9f29-4b38-98eb-8b35ce878a79)</div>
+
+
+***
+
+
+### Custom API Queries
+
+The Custom API Request section gives you a place to make custom requests to the API if you wish. You can use the drop down to select other HTTP methods and can use the text box to insert POST data.
+
+![image](https://github.com/dafthack/GraphRunner/assets/2296229/ff60d8ea-241d-46fd-8394-8a86a0838ab2)
+
+
+***
+
+### Directory
+
+The directory sections provide the ability to gather users and groups from the directory.
+
+![image](https://github.com/dafthack/GraphRunner/assets/2296229/c96363f5-4560-4e2b-987b-97e6fd1da7b8)
+
