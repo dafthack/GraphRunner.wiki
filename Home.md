@@ -12,4 +12,4 @@ A PowerShell script containing a number of modules for post-compromise recon, pe
 An HTML graphic user interface to be used with an access token. Provides various modules around enumeration and pillaging data from services such as Outlook, SharePoint, OneDrive, and Teams.
 
 ### [PHPRedirector](https://github.com/dafthack/GraphRunner/wiki/PHPRedirector)
-A basic PHP script that can be used to capture OAuth authorization codes during an OAuth consent flow.
+A basic PHP script that can be used to capture OAuth authorization codes during an OAuth consent flow and a Python script to automatically complete the flow to obtain access tokens.
