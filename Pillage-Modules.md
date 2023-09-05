@@ -24,7 +24,7 @@ ResultCount    - The amount of files returned in the search results (default = 2
 PageResults    - Using paging it will return all possible results for a search term
 ```
 ```PowerShell
-Invoke-SearchSharePointAndOneDrive -Tokens $tokens -SearchTerm 'password filetype:xlsx'
+Invoke-SearchSharePointAndOneDrive -Tokens $tokens -SearchTerm 'password AND filetype:xlsx'
 ```
 
 #### Invoke-SearchTeams
