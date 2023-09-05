@@ -38,6 +38,8 @@ redirect-uri    - The Redirect URI used in the authorization request
 scope           - Permission scope of the app "Mail.Read openid etc"
 ```
 
+## Execution
+
 When you are ready to capture codes you can run AutoOAuthFlow.py to watch for new OAuth codes and complete the flow using your App credentials. Whenever a web request is sent to the web server that contains an OAuth code it will be written to codes-bak.txt and will be used to attempt OAuth flow completion to obtain access tokens. If successful, the access tokens will be written to access_tokens.txt in the same directory as the Python script.
 
 ```bash
