@@ -3,6 +3,8 @@ There has been a great deal of research into leveraging Microsoft APIs for offen
 
 [ROADTools](https://github.com/dirkjanm/ROADtools) by [Dirk-jan](https://twitter.com/_dirkjan)
 
+[AADInternals](https://github.com/Gerenios/AADInternals) by [DrAzureAD](https://x.com/drazuread)
+
 [TeamFiltration](https://github.com/Flangvik/TeamFiltration) by [Flangvik](https://twitter.com/flangvik)
 
 [TokenTactics](https://github.com/rvrsh3ll/TokenTactics) by [rvrsh3ll](https://twitter.com/424f424f)
