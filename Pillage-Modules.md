@@ -64,6 +64,16 @@ OutFile        - File to output the results to
 Get-Inbox -Tokens $tokens -userid deckard@tyrellcorporation.io -TotalMessages 50 -OutFile emails.csv
 ```
 
+#### Get-TeamsChat
+This module downloads full Teams chat conversations. It will prompt to either download all conversations for a particular user or if you want to download individual conversations using a chat ID. This modules requires that you have a token scoped to Chat.ReadBasic, Chat.Read, or Chat.ReadWrite.
+```
+--OPTIONS--
+Tokens         - Pass the $tokens global variable after authenticating to this parameter
+```
+```PowerShell
+Get-TeamsChat -Tokens $tokens 
+```
+
 ### Supplemental Modules
 #### Invoke-DriveFileDownload
 If you want to download individual files from SharePoint and OneDrive you can use the DriveID & ItemID output with the Invoke-SearchSharePointAndOneDrive module. 
