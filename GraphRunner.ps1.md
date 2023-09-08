@@ -39,6 +39,7 @@ Import-Module .\GraphRunner.ps1
 * **Invoke-SearchTeams** - Can search all Teams messages in all channels that are readable by the current user.
 * **Invoke-SearchUserAttributes** - Search for terms across all user attributes in a directory
 * **Get-Inbox** - Gets the latest inbox items from a mailbox and can be used to read other user mailboxes (shared)
+* **Get-TeamsChat** - Downloads full Teams chat conversations
 
 [Invoke-GraphRunner Module](https://github.com/dafthack/GraphRunner/wiki/Invoke%E2%80%90GraphRunner)
 
