@@ -81,6 +81,7 @@ The "OneDrive Shared Files" button will load files that have been shared with th
 
 The SharePoint section will load the user's SharePoint documents. 
 
-![image](https://github.com/dafthack/GraphRunner/assets/2296229/e761e6eb-695e-425f-afec-ad859fd2bbbe)
+![image](https://github.com/dafthack/GraphRunner/assets/2296229/a28ca733-84ae-416c-8f69-961d16424404)
+
 
 
