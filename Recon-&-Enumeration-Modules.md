@@ -52,7 +52,15 @@ AccessToken         - Pass the $tokens.access_token global variable after authen
 ```PowerShell
 Get-SecurityGroups -AccessToken $tokens.access_token
 ```
-
+#### Get-UpdatableGroups
+Gets groups that may be able to be modified by the current user
+```
+--OPTIONS--
+Tokens         - Pass the $tokens global variable after authenticating to this parameterr
+```
+```PowerShell
+Get-UpdatableGroups -Tokens $tokens
+```
 #### Invoke-GraphOpenInboxFinder
 This module attempts to locate mailboxes in a tenant that have allowed other users to read them. By providing a userlist the module will attempt to access the inbox of each user and display if it was successful. The access token needs to be scoped to Mail.Read.Shared or Mail.ReadWrite.Shared for this to work. 
 ```
