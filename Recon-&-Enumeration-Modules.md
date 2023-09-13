@@ -56,7 +56,7 @@ Get-SecurityGroups -AccessToken $tokens.access_token
 Gets groups that may be able to be modified by the current user
 ```
 --OPTIONS--
-Tokens         - Pass the $tokens global variable after authenticating to this parameterr
+Tokens         - Pass the $tokens global variable after authenticating to this parameter
 ```
 ```PowerShell
 Get-UpdatableGroups -Tokens $tokens
