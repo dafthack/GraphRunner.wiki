@@ -23,6 +23,7 @@ Import-Module .\GraphRunner.ps1
 * **Invoke-DumpApps** - Gets app registrations and external enterprise apps along with consent and scope info
 * **Get-AzureADUsers** - Gets user directory 
 * **Get-SecurityGroups** - Gets security groups and members
+* **Get-UpdatableGroups** - Gets groups that may be able to be modified by the current user
 * **Invoke-GraphOpenInboxFinder** - Checks each user’s inbox in a list to see if they are readable
 
 [Persistence Modules](https://github.com/dafthack/GraphRunner/wiki/Persistence-Modules)
