@@ -9,7 +9,10 @@ Get-GraphTokens
 
 #### Invoke-RefreshGraphTokens
 Access tokens typically have an expiration time of one hour so it will be necessary to refresh them occasionally. If you have already run the Get-GraphTokens command your refresh tokens will be utilized when you run Invoke-RefreshGraphTokens to obtain a new set of tokens.
-
+--OPTIONS--
+TenantId     - The Tenant ID where the token is being refreshed
+RefreshToken   - A refresh token from an authenticated session
+```
 ```PowerShell
 Invoke-RefreshGraphTokens
 ```
