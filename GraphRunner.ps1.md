@@ -24,6 +24,7 @@ Import-Module .\GraphRunner.ps1
 * **Get-AzureADUsers** - Gets user directory 
 * **Get-SecurityGroups** - Gets security groups and members
 * **Get-UpdatableGroups** - Gets groups that may be able to be modified by the current user
+* **Get-SharePointSiteURLs** - Gets a list of SharePoint site URLs visible to the current user
 * **Invoke-GraphOpenInboxFinder** - Checks each user’s inbox in a list to see if they are readable
 
 [Persistence Modules](https://github.com/dafthack/GraphRunner/wiki/Persistence-Modules)
@@ -31,6 +32,7 @@ Import-Module .\GraphRunner.ps1
 * **Invoke-InjectOAuthApp** - Injects an app registration into the tenant
 * **Invoke-SecurityGroupCloner** - Clones a security group while using an identical name and member list but can inject another user as well
 * **Invoke-InviteGuest** - Invites a guest user to the tenant
+* **Invoke-AddGroupMember** - Adds a member to a group
 * **Invoke-DeleteOAuthApp** - Delete an OAuth App
 
 [Pillage Modules](https://github.com/dafthack/GraphRunner/wiki/Pillage-Modules)
