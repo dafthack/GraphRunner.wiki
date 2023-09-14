@@ -26,7 +26,7 @@ PageResults    - Using paging it will return all possible results for a search t
 ```PowerShell
 Invoke-SearchSharePointAndOneDrive -Tokens $tokens -SearchTerm 'password AND filetype:xlsx'
 ```
-
+You can use this short script to loop through the default_detectors.json file (Snaffler-like functionality)
 ```PowerShell
 $folderName = "SharePointSearch-" + (Get-Date -Format 'yyyyMMddHHmmss')
 New-Item -Path $folderName -ItemType Directory | Out-Null
