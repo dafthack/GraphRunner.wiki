@@ -27,6 +27,16 @@ PageResults    - Using paging it will return all possible results for a search t
 Invoke-SearchSharePointAndOneDrive -Tokens $tokens -SearchTerm 'password AND filetype:xlsx'
 ```
 
+```PowerShell
+$folderName = "SharePointSearch-" + (Get-Date -Format 'yyyyMMddHHmmss')
+New-Item -Path $folderName -ItemType Directory | Out-Null
+$spout = "$folderName\interesting-files.csv"
+$DetectorFile = ".\default_detectors.json"
+$detectors = Get-Content $DetectorFile
+$detector = $detectors |ConvertFrom-Json
+foreach($detect in $detector.Detectors){Invoke-SearchSharePointAndOneDrive  -Tokens $tokens -SearchTerm $detect.SearchQuery -DetectorName $detect.DetectorName -PageResults -ResultCount 500 -ReportOnly -OutFile $spout -GraphRun}
+```
+
 #### Invoke-SearchTeams
 This module uses the Substrate search API to search for specific terms in Teams channels visible to the logged in user.
 ```
