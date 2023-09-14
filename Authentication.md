@@ -14,6 +14,7 @@ Access tokens typically have an expiration time of one hour so it will be necess
 TenantId     - The Tenant ID where the token is being refreshed
 RefreshToken   - A refresh token from an authenticated session
 ```
+
 ```PowerShell
 Invoke-RefreshGraphTokens
 ```
