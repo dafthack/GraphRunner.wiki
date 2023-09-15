@@ -47,16 +47,4 @@ CustomMessageBody     - Change the message body sent in the invite
 Invoke-InviteGuest -Tokens $tokens -DisplayName "Lord Voldemort" -EmailAddress "iamlordvoldemort@31337schoolofhackingandwizardry.com"
 ```
 
-***
-### Supplemental Modules
 
-#### Invoke-DeleteOAuthApp
-
-```
---OPTIONS--
-Tokens         - Pass the $tokens global variable after authenticating to this parameter
-ObjectID       - The Object ID (not appID) of the app registration you want to delete
-```
-```PowerShell
-Invoke-DeleteOAuthApp -Tokens $tokens -ObjectID 967d320f-da00-49d1-a91a-abd9d4b327dc
-```
