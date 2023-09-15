@@ -13,8 +13,6 @@ Import-Module .\GraphRunner.ps1
 * **Invoke-RefreshGraphTokens** - Use a refresh token to obtain new access tokens
 * **Get-AzureAppTokens** - Complete OAuth flow as an app to obtain access tokens
 * **Invoke-RefreshAzureAppTokens** - Use a refresh token and app credentials to refresh a token
-* **Invoke-AutoOAuthFlow** - Automates OAuth flow by standing up a web server and listening for auth code
-* **Invoke-CheckAccess** - Check if tokens are valid
 
 [Recon & Enumeration Modules](https://github.com/dafthack/GraphRunner/wiki/Recon-&-Enumeration-Modules)
 
@@ -24,6 +22,7 @@ Import-Module .\GraphRunner.ps1
 * **Get-AzureADUsers** - Gets user directory 
 * **Get-SecurityGroups** - Gets security groups and members
 * **Get-UpdatableGroups** - Gets groups that may be able to be modified by the current user
+* **Get-DynamicGroups** - Finds dynamic groups and displays membership rules
 * **Get-SharePointSiteURLs** - Gets a list of SharePoint site URLs visible to the current user
 * **Invoke-GraphOpenInboxFinder** - Checks each user’s inbox in a list to see if they are readable
 
@@ -33,7 +32,6 @@ Import-Module .\GraphRunner.ps1
 * **Invoke-SecurityGroupCloner** - Clones a security group while using an identical name and member list but can inject another user as well
 * **Invoke-InviteGuest** - Invites a guest user to the tenant
 * **Invoke-AddGroupMember** - Adds a member to a group
-* **Invoke-DeleteOAuthApp** - Delete an OAuth App
 
 [Pillage Modules](https://github.com/dafthack/GraphRunner/wiki/Pillage-Modules)
 
@@ -47,3 +45,9 @@ Import-Module .\GraphRunner.ps1
 [Invoke-GraphRunner Module](https://github.com/dafthack/GraphRunner/wiki/Invoke%E2%80%90GraphRunner)
 
 * **Invoke-GraphRunner** - Runs Invoke-GraphRecon, Get-AzureADUsers, Get-SecurityGroups, Invoke-DumpCAPS, Invoke-DumpApps, and then uses the default_detectors.json file to search with Invoke-SearchMailbox, Invoke-SearchSharePointAndOneDrive, and Invoke-SearchTeams.
+
+[Supplemental Modules](https://github.com/dafthack/GraphRunner/wiki/Supplemental-Modules)
+* **Invoke-DeleteOAuthApp** - Delete an OAuth App
+* **Invoke-DriveFileDownload** - Has the ability to download single files from SharePoint and OneDrive as the current user.
+* **Invoke-CheckAccess** - Check if tokens are valid
+* **Invoke-HTTPServer** - A basic web server to use for accessing the emailviewer that is output from Invoke-SearchMailbox
