@@ -70,6 +70,15 @@ Tokens         - Pass the $tokens global variable after authenticating to this p
 ```PowerShell
 Get-DynamicGroups -Tokens $tokens
 ```
+#### Get-SharePointSiteURLs
+Gets a list of SharePoint site URLs visible to the current user
+```
+--OPTIONS--
+Tokens         - Pass the $tokens global variable after authenticating to this parameter
+```
+```PowerShell
+Get-SharePointSiteURLs -Tokens $tokens
+```
 #### Invoke-GraphOpenInboxFinder
 This module attempts to locate mailboxes in a tenant that have allowed other users to read them. By providing a userlist the module will attempt to access the inbox of each user and display if it was successful. The access token needs to be scoped to Mail.Read.Shared or Mail.ReadWrite.Shared for this to work. 
 ```
