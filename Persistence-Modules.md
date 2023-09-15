@@ -47,4 +47,15 @@ CustomMessageBody     - Change the message body sent in the invite
 Invoke-InviteGuest -Tokens $tokens -DisplayName "Lord Voldemort" -EmailAddress "iamlordvoldemort@31337schoolofhackingandwizardry.com"
 ```
 
+#### Invoke-AddGroupMember
+
+```
+--OPTIONS--
+Tokens         - Pass the $tokens global variable after authenticating to this parameter
+GroupId        - The guid of the user ID you are adding the member to
+UserId         - The ID of the object that you want to add to the group
+```
+```PowerShell
+Invoke-AddGroupMember -Tokens $tokens -groupID e6a413c2-2aa4-4a80-9c16-88c1687f57d9 -userId 7a3d8bfe-e4c7-46c0-93ec-ef2b1c8a0b4a
+```
 
