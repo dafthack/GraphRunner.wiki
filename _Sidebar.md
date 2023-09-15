@@ -12,6 +12,8 @@
 
     * [Invoke-GraphRunner Module](https://github.com/dafthack/GraphRunner/wiki/Invoke%E2%80%90GraphRunner)
 
+    * [Supplemental Modules](https://github.com/dafthack/GraphRunner/wiki/Supplemental-Modules)
+
   * [GraphRunnerGUI.html](https://github.com/dafthack/GraphRunner/wiki/GraphRunnerGUI.html)
 
     * [Getting Started](https://github.com/dafthack/GraphRunner/wiki/GraphRunnerGUI.html#getting-started)
