@@ -36,6 +36,7 @@ Import-Module .\GraphRunner.ps1
 [Pillage Modules](https://github.com/dafthack/GraphRunner/wiki/Pillage-Modules)
 
 * **Invoke-SearchSharePointAndOneDrive** - Search across all SharePoint sites and OneDrive drives visible to the user
+* **Invoke-ImmersiveFileReader** - Open restricted files with the immersive reader
 * **Invoke-SearchMailbox** - Has the ability to do deep searches across a user’s mailbox and can export messages
 * **Invoke-SearchTeams** - Can search all Teams messages in all channels that are readable by the current user.
 * **Invoke-SearchUserAttributes** - Search for terms across all user attributes in a directory
