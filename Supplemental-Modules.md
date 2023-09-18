@@ -34,6 +34,17 @@ ObjectID       - The Object ID (not appID) of the app registration you want to d
 Invoke-DeleteOAuthApp -Tokens $tokens -ObjectID 967d320f-da00-49d1-a91a-abd9d4b327dc
 ```
 
+#### Invoke-DriveFileDownload
+If you want to download individual files from SharePoint and OneDrive you can use the DriveID & ItemID output with the Invoke-SearchSharePointAndOneDrive module. 
+```
+--OPTIONS--
+Tokens         - Pass the $tokens global variable after authenticating to this parameter
+DriveItemIDs   - A combined value of the drive ID and item ID separated by a colon like this: "b!wDDN4DNGFFufSAEEN8TO3FEfeD9gdE3fm2O_-kGSapywefT_je-ghthhilmtycsZ\:01AVEVEP23EJ43DPEVEGEF7IZ6YEFEF222"
+Filename       - The filename you want to download the file to
+```
+```PowerShell
+Invoke-DriveFileDownload -Tokens $tokens -FileName "Passwords.docx" -DriveItemIDs "b!wDDN4DNGFFufSAEEN8TO3FEfeD9gdE3fm2O_-kGSapywefT_je-ghthhilmtycsZ\:01AVEVEP23EJ43DPEVEGEF7IZ6YEFEF222"
+```
 
 #### Invoke-HTTPServer
 A basic web server to use for accessing the emailviewer.html file output from Invoke-SearchMailbox.
