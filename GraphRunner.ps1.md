@@ -38,7 +38,7 @@ Import-Module .\GraphRunner.ps1
 * **Invoke-SearchSharePointAndOneDrive** - Search across all SharePoint sites and OneDrive drives visible to the user
 * **Invoke-ImmersiveFileReader** - Open restricted files with the immersive reader
 * **Invoke-SearchMailbox** - Has the ability to do deep searches across a user’s mailbox and can export messages
-* **Invoke-SearchTeams** - Can search all Teams messages in all channels that are readable by the current user.
+* **Invoke-SearchTeams** - Can search all Teams messages in all channels that are readable by the current user
 * **Invoke-SearchUserAttributes** - Search for terms across all user attributes in a directory
 * **Get-Inbox** - Gets the latest inbox items from a mailbox and can be used to read other user mailboxes (shared)
 * **Get-TeamsChat** - Downloads full Teams chat conversations
@@ -48,7 +48,8 @@ Import-Module .\GraphRunner.ps1
 * **Invoke-GraphRunner** - Runs Invoke-GraphRecon, Get-AzureADUsers, Get-SecurityGroups, Invoke-DumpCAPS, Invoke-DumpApps, and then uses the default_detectors.json file to search with Invoke-SearchMailbox, Invoke-SearchSharePointAndOneDrive, and Invoke-SearchTeams.
 
 [Supplemental Modules](https://github.com/dafthack/GraphRunner/wiki/Supplemental-Modules)
+* **Invoke-AutoOAuthFlow** - Automates the OAuth flow completion to obtain access and refresh keys when a user grants consent to an app registration
 * **Invoke-DeleteOAuthApp** - Delete an OAuth App
-* **Invoke-DriveFileDownload** - Has the ability to download single files from SharePoint and OneDrive as the current user.
+* **Invoke-DriveFileDownload** - Has the ability to download single files from SharePoint and OneDrive as the current user
 * **Invoke-CheckAccess** - Check if tokens are valid
 * **Invoke-HTTPServer** - A basic web server to use for accessing the emailviewer that is output from Invoke-SearchMailbox
