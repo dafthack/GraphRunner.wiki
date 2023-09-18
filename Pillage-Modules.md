@@ -37,6 +37,19 @@ $detector = $detectors |ConvertFrom-Json
 foreach($detect in $detector.Detectors){Invoke-SearchSharePointAndOneDrive  -Tokens $tokens -SearchTerm $detect.SearchQuery -DetectorName $detect.DetectorName -PageResults -ResultCount 500 -ReportOnly -OutFile $spout -GraphRun}
 ```
 
+#### Invoke-ImmersiveFileReader
+Simple module to read a file with the immersive reader.
+```
+--OPTIONS--
+Tokens           - Pass the $tokens global variable after authenticating to this parameter
+SharePointDomain - The target SharePoint domain. e.g. targetcompany.sharepoint.com
+DriveID          - The drive ID
+FileID           - The ID of the file to open
+```
+```PowerShell
+Invoke-ImmersiveFileReader -Tokens $tokens -SharePointDomain targetcompany.sharepoint.com -DriveID <drive ID> -FileID <FileID>
+```
+
 #### Invoke-SearchTeams
 This module uses the Substrate search API to search for specific terms in Teams channels visible to the logged in user.
 ```
