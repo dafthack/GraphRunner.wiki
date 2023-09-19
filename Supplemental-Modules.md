@@ -24,7 +24,7 @@ Invoke-AutoOAuthFlow -ClientId "13483541-1337-4a13-1234-0123456789ABC" -ClientSe
 ```
 
 #### Invoke-DeleteOAuthApp
-
+Deletes an OAuth app
 ```
 --OPTIONS--
 Tokens         - Pass the $tokens global variable after authenticating to this parameter
@@ -32,6 +32,29 @@ ObjectID       - The Object ID (not appID) of the app registration you want to d
 ```
 ```PowerShell
 Invoke-DeleteOAuthApp -Tokens $tokens -ObjectID 967d320f-da00-49d1-a91a-abd9d4b327dc
+```
+
+#### Invoke-DeleteGroup
+Deletes a group
+```
+--OPTIONS--
+Tokens         - Pass the $tokens global variable after authenticating to this parameter
+GroupID      - The object ID of the group you want to delete
+```
+```PowerShell
+Invoke-DeleteGroup -Tokens $tokens -groupID e6a413c2-2aa4-4a80-9c16-88c1687f57d9
+```
+
+#### Invoke-RemoveGroupMember
+Removes a member object ID from a group
+```
+--OPTIONS--
+Tokens         - Pass the $tokens global variable after authenticating to this parameter
+GroupID      - The object ID of the group you want to modify
+UserID       - The ID of the object that you want to remove from the group
+```
+```PowerShell
+Invoke-RemoveGroupMember -Tokens $tokens -groupID e6a413c2-2aa4-4a80-9c16-88c1687f57d9 -userId 7a3d8bfe-e4c7-46c0-93ec-ef2b1c8a0b4a
 ```
 
 #### Invoke-DriveFileDownload
