@@ -50,6 +50,8 @@ Import-Module .\GraphRunner.ps1
 [Supplemental Modules](https://github.com/dafthack/GraphRunner/wiki/Supplemental-Modules)
 * **Invoke-AutoOAuthFlow** - Automates the OAuth flow completion to obtain access and refresh keys when a user grants consent to an app registration
 * **Invoke-DeleteOAuthApp** - Delete an OAuth App
+* **Invoke-DeleteGroup** - Delete a group
+* **Invoke-RemoveGroupMember** - Module for removing users/members from groups
 * **Invoke-DriveFileDownload** - Has the ability to download single files from SharePoint and OneDrive as the current user
 * **Invoke-CheckAccess** - Check if tokens are valid
 * **Invoke-HTTPServer** - A basic web server to use for accessing the emailviewer that is output from Invoke-SearchMailbox
