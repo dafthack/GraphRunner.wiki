@@ -6,9 +6,10 @@ This module gathers information about the tenant including the primary contact i
 ```
 --OPTIONS--
 Tokens         - Pass the $tokens global variable after authenticating to this parameter
+PermissionEnum - Enumerates individual permissions for the current user.
 ```
 ```PowerShell
-Invoke-GraphRecon -Tokens $tokens
+Invoke-GraphRecon -Tokens $tokens -PermissionEnum
 ```
 
 #### Invoke-DumpCAPS
