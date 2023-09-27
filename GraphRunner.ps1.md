@@ -13,6 +13,7 @@ Import-Module .\GraphRunner.ps1
 * **Invoke-RefreshGraphTokens** - Use a refresh token to obtain new access tokens
 * **Get-AzureAppTokens** - Complete OAuth flow as an app to obtain access tokens
 * **Invoke-RefreshAzureAppTokens** - Use a refresh token and app credentials to refresh a token
+* **Invoke-AutoTokenRefresh** - Refresh tokens at an interval
 
 [Recon & Enumeration Modules](https://github.com/dafthack/GraphRunner/wiki/Recon-&-Enumeration-Modules)
 
