@@ -48,7 +48,7 @@ Get-AzureADUsers -Tokens $tokens -OutFile users.txt
 Create a list of security groups along with their members.
 ```
 --OPTIONS--
-AccessToken         - Pass the $tokens.access_token global variable after authenticating to this parameter
+Tokens         - Pass the $tokens global variable after authenticating to this parameter
 ```
 ```PowerShell
 Get-SecurityGroups -AccessToken $tokens.access_token
