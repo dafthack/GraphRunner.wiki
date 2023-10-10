@@ -78,3 +78,28 @@ Port       - Port to spin up the listener on
 ```PowerShell
 Invoke-HTTPServer -Port 10000
 ```
+
+#### Invoke-BruteClientIDAccess
+Test different CLientID's against MSGraph to determine permissions
+```
+--OPTIONS--
+domain - Domain associated with the refresh token
+resource - Target resource URL (default is https://graph.microsoft.com)
+refreshToken - The refresh token to test with
+Device - Device type ('Android','IE','Chrome','Firefox','Edge','Safari')
+Browser - User agent to set
+```
+```PowerShell
+Invoke-BruteClientIDAccess -domain tyrellcorporation.io -refreshToken "0.AUYAME_t6323HU6qUZSUEFEWWd232..."
+```
+
+#### Invoke-ImportTokens
+Import an access token and refresh token into the global $tokens variable
+```
+--OPTIONS--
+AccessToken - Your access token
+RefreshToken - Your refresh token
+```
+```PowerShell
+Invoke-ImportTokens -AccessToken "eyj... " -RefreshToken "0.AUYA..."
+```
