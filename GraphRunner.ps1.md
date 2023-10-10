@@ -56,3 +56,5 @@ Import-Module .\GraphRunner.ps1
 * **Invoke-DriveFileDownload** - Has the ability to download single files from SharePoint and OneDrive as the current user
 * **Invoke-CheckAccess** - Check if tokens are valid
 * **Invoke-HTTPServer** - A basic web server to use for accessing the emailviewer that is output from Invoke-SearchMailbox
+* **Get-TenantID** - From an unauthenticated context retrieves a tenant ID associated with a domain
+* **Invoke-BruteClientIDAccess** - Test different client_id's against MSGraph to determine permissions
