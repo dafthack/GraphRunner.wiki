@@ -25,6 +25,7 @@ Import-Module .\GraphRunner.ps1
 * **Get-UpdatableGroups** - Gets groups that may be able to be modified by the current user
 * **Get-DynamicGroups** - Finds dynamic groups and displays membership rules
 * **Get-SharePointSiteURLs** - Gets a list of SharePoint site URLs visible to the current user
+* **Get-TenantID** - From an unauthenticated context retrieves a tenant ID associated with a domain
 * **Invoke-GraphOpenInboxFinder** - Checks each user’s inbox in a list to see if they are readable
 
 [Persistence Modules](https://github.com/dafthack/GraphRunner/wiki/Persistence-Modules)
@@ -56,5 +57,4 @@ Import-Module .\GraphRunner.ps1
 * **Invoke-DriveFileDownload** - Has the ability to download single files from SharePoint and OneDrive as the current user
 * **Invoke-CheckAccess** - Check if tokens are valid
 * **Invoke-HTTPServer** - A basic web server to use for accessing the emailviewer that is output from Invoke-SearchMailbox
-* **Get-TenantID** - From an unauthenticated context retrieves a tenant ID associated with a domain
 * **Invoke-BruteClientIDAccess** - Test different client_id's against MSGraph to determine permissions
