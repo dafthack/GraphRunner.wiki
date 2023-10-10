@@ -90,3 +90,12 @@ Userlist       - A list of usernames one per line
 ```PowerShell
 Invoke-GraphOpenInboxFinder -Tokens $tokens -Userlist users.txt
 ```
+#### Get-TenantID
+This module attempts to gather a tenant ID associated with a domain.
+```
+--OPTIONS--
+Domain   - Pass the $tokens global variable after authenticating to this parameter
+```
+```PowerShell
+Get-TenantID -Domain 
+```
