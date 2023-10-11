@@ -13,3 +13,6 @@ An HTML graphic user interface to be used with an access token. Provides various
 
 ### [PHPRedirector](https://github.com/dafthack/GraphRunner/wiki/PHPRedirector)
 A basic PHP script that can be used to capture OAuth authorization codes during an OAuth consent flow and a Python script to automatically complete the flow to obtain access tokens.
+
+### [Potential Attack Path Examples](https://github.com/dafthack/GraphRunner/wiki/Potential-Attack-Path-Examples)
+A few examples of where GraphRunner may assist in identifying and exploiting certain scenarios.
