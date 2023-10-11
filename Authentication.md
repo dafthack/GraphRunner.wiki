@@ -9,6 +9,10 @@ UserPasswordAuth    - Provide a username and password for authentication instead
 ```PowerShell
 Get-GraphTokens
 ```
+![Untitled](https://github.com/dafthack/GraphRunner/assets/2296229/2d53e6cc-4f00-4cfa-bed4-d094d66f96d5)
+![Untitled](https://github.com/dafthack/GraphRunner/assets/2296229/e648d6d6-6c58-4c05-a7b9-00af992e7929)
+![Untitled](https://github.com/dafthack/GraphRunner/assets/2296229/0a8c3cd4-842d-429a-a508-49ba3ef556f5)
+
 
 #### Invoke-RefreshGraphTokens
 Access tokens typically have an expiration time of one hour so it will be necessary to refresh them occasionally. If you have already run the Get-GraphTokens command your refresh tokens will be utilized when you run Invoke-RefreshGraphTokens to obtain a new set of tokens.
