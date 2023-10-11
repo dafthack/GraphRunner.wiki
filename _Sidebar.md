@@ -28,4 +28,6 @@
 
   * [PHPRedirector](https://github.com/dafthack/GraphRunner/wiki/PHPRedirector)
 
+* [Potential Attack Path Examples](https://github.com/dafthack/GraphRunner/wiki/Potential-Attack-Path-Examples)
+
 * [Credits & Acknowledgements](https://github.com/dafthack/GraphRunner/wiki/Credits-&-Acknowledgements)
