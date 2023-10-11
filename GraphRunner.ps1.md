@@ -6,6 +6,8 @@ To get started, import GraphRunner into a new PowerShell session.
 ```PowerShell
 Import-Module .\GraphRunner.ps1
 ```
+![Untitled](https://github.com/dafthack/GraphRunner/assets/2296229/af271940-f4f0-434b-80b6-bdf19bbfad8d)
+
 ****
 [Authentication](https://github.com/dafthack/GraphRunner/wiki/Authentication)
 
