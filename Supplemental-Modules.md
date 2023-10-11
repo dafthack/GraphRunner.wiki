@@ -69,6 +69,9 @@ Filename       - The filename you want to download the file to
 Invoke-DriveFileDownload -Tokens $tokens -FileName "Passwords.docx" -DriveItemIDs "b!wDDN4DNGFFufSAEEN8TO3FEfeD9gdE3fm2O_-kGSapywefT_je-ghthhilmtycsZ\:01AVEVEP23EJ43DPEVEGEF7IZ6YEFEF222"
 ```
 
+![Untitled](https://github.com/dafthack/GraphRunner/assets/2296229/1a6d1f3c-6191-426f-ac19-a87910f4f7a9)
+
+
 #### Invoke-HTTPServer
 A basic web server to use for accessing the emailviewer.html file output from Invoke-SearchMailbox.
 ```
