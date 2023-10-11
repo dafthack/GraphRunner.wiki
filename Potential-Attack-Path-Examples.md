@@ -27,7 +27,7 @@ Guest users can be injected into groups too but your current user (Entra ID user
 ### Persistence via OAuth App
 
 1. Inject an OAuth App registration (Invoke-InjectOAuthApp) into the same tenant as the compromised user.
-2. Setup a listener to complete the OAuth flow with either Invoke-AutoOAuthFlow to catch the redirect on your localhost or the AutoOAuthFlow.py(http://autooauthflow.py/) script to catch it on another server.
+2. Setup a listener to complete the OAuth flow with either Invoke-AutoOAuthFlow to catch the redirect on your localhost or the AutoOAuthFlow.py script to catch it on another server.
 3. After consenting to the app it will generate tokens associated with the app registration that can be leveraged for accessing M365 as the user.
 4. If the user changes their password you still have access as the app.
 5. If all sessions get killed the refresh token of the app is still valid until it expires (default is 1 hour from creation time)
