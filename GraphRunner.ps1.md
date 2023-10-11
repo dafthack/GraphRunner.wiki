@@ -29,6 +29,7 @@ Import-Module .\GraphRunner.ps1
 * **Get-SharePointSiteURLs** - Gets a list of SharePoint site URLs visible to the current user
 * **Get-TenantID** - From an unauthenticated context retrieves a tenant ID associated with a domain
 * **Invoke-GraphOpenInboxFinder** - Checks each user’s inbox in a list to see if they are readable
+* **Get-TenantID** - Retrieves the tenant GUID from the domain name
 
 [Persistence Modules](https://github.com/dafthack/GraphRunner/wiki/Persistence-Modules)
 
@@ -60,3 +61,5 @@ Import-Module .\GraphRunner.ps1
 * **Invoke-CheckAccess** - Check if tokens are valid
 * **Invoke-HTTPServer** - A basic web server to use for accessing the emailviewer that is output from Invoke-SearchMailbox
 * **Invoke-BruteClientIDAccess** - Test different client_id's against MSGraph to determine permissions
+* **Invoke-ImportTokens** - Import tokens from other tools for use in GraphRunner
+* **Get-UserObjectID** - Retrieves an Object ID for a user
