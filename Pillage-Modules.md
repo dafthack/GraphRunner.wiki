@@ -87,6 +87,9 @@ SearchTerm     - The term you want to search across user attributes
 Invoke-SearchUserAttributes -Tokens $tokens -SearchTerm "password"
 ```
 
+![image](https://github.com/dafthack/GraphRunner/assets/2296229/0b1a0ed2-5108-4b98-8208-32abc440f049)
+
+
 #### Get-Inbox
 This module will pull the latest emails from the inbox of a particular user. NOTE: This is the module you want to use if you are reading mail from a shared mailbox.
 ```
@@ -112,3 +115,7 @@ Tokens         - Pass the $tokens global variable after authenticating to this p
 ```PowerShell
 Get-TeamsChat -Tokens $tokens 
 ```
+![image](https://github.com/dafthack/GraphRunner/assets/2296229/3078d4dd-901c-46f5-b001-d880e3a6b220)
+
+![image](https://github.com/dafthack/GraphRunner/assets/2296229/c0bcb471-3c49-47ff-b185-be6d56d2b437)
+
