@@ -14,6 +14,11 @@ PageResults    - Enables paging to page through results
 Invoke-SearchMailbox -Tokens $tokens -SearchTerm "password" -MessageCount 40
 ```
 
+![Untitled](https://github.com/dafthack/GraphRunner/assets/2296229/91f8efaf-5bf4-45cd-98d2-2f8ca9081589)
+
+![Untitled](https://github.com/dafthack/GraphRunner/assets/2296229/f3403a4a-838f-4078-acf0-8a527754bf75)
+
+
 #### Invoke-SearchSharePointAndOneDrive
 This module uses the Graph search API to search for specific terms in all SharePoint and OneDrive drives available to the logged in user. It prompts the user which files they want to download.
 ```
@@ -26,6 +31,8 @@ PageResults    - Using paging it will return all possible results for a search t
 ```PowerShell
 Invoke-SearchSharePointAndOneDrive -Tokens $tokens -SearchTerm 'password AND filetype:xlsx'
 ```
+![Untitled](https://github.com/dafthack/GraphRunner/assets/2296229/759a8b7d-3997-48b7-89af-19bf45550bac)
+
 You can use this short script to loop through the default_detectors.json file (Snaffler-like functionality)
 ```PowerShell
 $folderName = "SharePointSearch-" + (Get-Date -Format 'yyyyMMddHHmmss')
@@ -36,6 +43,9 @@ $detectors = Get-Content $DetectorFile
 $detector = $detectors |ConvertFrom-Json
 foreach($detect in $detector.Detectors){Invoke-SearchSharePointAndOneDrive  -Tokens $tokens -SearchTerm $detect.SearchQuery -DetectorName $detect.DetectorName -PageResults -ResultCount 500 -ReportOnly -OutFile $spout -GraphRun}
 ```
+
+![Untitled](https://github.com/dafthack/GraphRunner/assets/2296229/ee0b2e6c-42e0-43eb-9570-c68c17a7ed26)
+
 
 #### Invoke-ImmersiveFileReader
 Simple module to read a file with the immersive reader.
@@ -86,6 +96,9 @@ OutFile        - File to output the results to
 ```PowerShell
 Get-Inbox -Tokens $tokens -userid deckard@tyrellcorporation.io -TotalMessages 50 -OutFile emails.csv
 ```
+
+![Untitled](https://github.com/dafthack/GraphRunner/assets/2296229/63438e06-b45e-4d9f-8e36-a6f8f3c825ea)
+
 
 #### Get-TeamsChat
 This module downloads full Teams chat conversations. It will prompt to either download all conversations for a particular user or if you want to download individual conversations using a chat ID. This modules requires that you have a token scoped to Chat.ReadBasic, Chat.Read, or Chat.ReadWrite.
