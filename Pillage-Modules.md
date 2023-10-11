@@ -73,6 +73,9 @@ OutFile        - File to output the results of the search to
 Invoke-SearchTeams -Tokens $tokens -SearchTerm "password" -ResultSize 100
 ```
 
+![Untitled](https://github.com/dafthack/GraphRunner/assets/2296229/236a9277-43a3-4e09-95e6-a9ff6b61140f)
+
+
 #### Invoke-SearchUserAttributes
 This module will query user attributes from the directory and search through them for a specific term.
 ```
