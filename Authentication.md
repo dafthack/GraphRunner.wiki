@@ -10,7 +10,13 @@ UserPasswordAuth    - Provide a username and password for authentication instead
 Get-GraphTokens
 ```
 ![Untitled](https://github.com/dafthack/GraphRunner/assets/2296229/2d53e6cc-4f00-4cfa-bed4-d094d66f96d5)
+
+After running Get-GraphTokens perform a device code auth at microsoft.com/devicelogin with the provided code.
+
 ![Untitled](https://github.com/dafthack/GraphRunner/assets/2296229/e648d6d6-6c58-4c05-a7b9-00af992e7929)
+
+After completing the device code auth GraphRunner should set the tokens to the $tokens variable.
+
 ![Untitled](https://github.com/dafthack/GraphRunner/assets/2296229/0a8c3cd4-842d-429a-a508-49ba3ef556f5)
 
 
