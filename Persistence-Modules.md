@@ -22,7 +22,7 @@ mail reader      - "openid","profile","offline_access","email","User.Read","Mail
 Invoke-InjectOAuthApp -AppName "Win Defend for M365" -ReplyUrl "https://windefend.azurewebsites.net" -scope "openid","Mail.Read","email","profile","offline_access" -Tokens $tokens
 ```
 
-![Untitled](https://github.com/dafthack/GraphRunner/assets/2296229/d6bdb573-3ae0-470b-95a2-82eec5198a8b)
+![Untitled](https://www.blackhillsinfosec.com/wp-content/uploads/2023/10/Untitled-20.png)
 
 
 
@@ -36,9 +36,9 @@ Tokens         - Pass the $tokens global variable after authenticating to this p
 Invoke-SecurityGroupCloner -Tokens $tokens
 ```
 
-![Untitled](https://github.com/dafthack/GraphRunner/assets/2296229/4d995a2d-f009-4c21-bfdc-445391d49642)
+![Untitled](https://www.blackhillsinfosec.com/wp-content/uploads/2023/10/Untitled-4-1.png)
 
-![Untitled](https://github.com/dafthack/GraphRunner/assets/2296229/1a2ac27c-4141-4ab3-9aee-5e4a06ddff42)
+![Untitled](https://www.blackhillsinfosec.com/wp-content/uploads/2023/10/Untitled-5-1.png)
 
 
 #### Invoke-InviteGuest
@@ -67,6 +67,6 @@ UserId         - The ID of the object that you want to add to the group
 ```PowerShell
 Invoke-AddGroupMember -Tokens $tokens -groupID e6a413c2-2aa4-4a80-9c16-88c1687f57d9 -userId 7a3d8bfe-e4c7-46c0-93ec-ef2b1c8a0b4a
 ```
-![Untitled](https://github.com/dafthack/GraphRunner/assets/2296229/7899b95c-587e-4450-890c-1291ddb3dc1e)
+![Untitled](https://www.blackhillsinfosec.com/wp-content/uploads/2023/10/Untitled-9-1.png)
 
 
