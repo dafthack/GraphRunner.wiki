@@ -45,4 +45,4 @@ When you are ready to capture codes you can run AutoOAuthFlow.py to watch for ne
 ```bash
 python3 AutoOAuthFlow.py -client-id  "13483541-1337-4a13-1234-0123456789ABC" -secret "v-Q8Q~fEXAMPLEEXAMPLEDsmKpQw_Wwd57-albMZ" -redirect-uri "https://<your azure app>.azurewebsites.net" -scope "openid profile offline_access email User.Read User.ReadBasic.All Mail.Read"
 ```
-![image](https://github.com/dafthack/GraphRunner/assets/2296229/544351a4-874a-4fb5-8010-400ac8264b3a)
+![image](https://www.blackhillsinfosec.com/wp-content/uploads/2023/10/Untitled-11-3.png)
