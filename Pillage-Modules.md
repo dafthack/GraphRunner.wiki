@@ -14,9 +14,9 @@ PageResults    - Enables paging to page through results
 Invoke-SearchMailbox -Tokens $tokens -SearchTerm "password" -MessageCount 40
 ```
 
-![Untitled](https://github.com/dafthack/GraphRunner/assets/2296229/91f8efaf-5bf4-45cd-98d2-2f8ca9081589)
+![Untitled](https://www.blackhillsinfosec.com/wp-content/uploads/2023/10/Untitled-10-1.png)
 
-![Untitled](https://github.com/dafthack/GraphRunner/assets/2296229/f3403a4a-838f-4078-acf0-8a527754bf75)
+![Untitled](https://www.blackhillsinfosec.com/wp-content/uploads/2023/10/Untitled-11-1.png)
 
 
 #### Invoke-SearchSharePointAndOneDrive
@@ -31,7 +31,7 @@ PageResults    - Using paging it will return all possible results for a search t
 ```PowerShell
 Invoke-SearchSharePointAndOneDrive -Tokens $tokens -SearchTerm 'password AND filetype:xlsx'
 ```
-![Untitled](https://github.com/dafthack/GraphRunner/assets/2296229/759a8b7d-3997-48b7-89af-19bf45550bac)
+![Untitled](https://www.blackhillsinfosec.com/wp-content/uploads/2023/10/Untitled-17-1.png)
 
 You can use this short script to loop through the default_detectors.json file (Snaffler-like functionality)
 ```PowerShell
@@ -44,7 +44,7 @@ $detector = $detectors |ConvertFrom-Json
 foreach($detect in $detector.Detectors){Invoke-SearchSharePointAndOneDrive  -Tokens $tokens -SearchTerm $detect.SearchQuery -DetectorName $detect.DetectorName -PageResults -ResultCount 500 -ReportOnly -OutFile $spout -GraphRun}
 ```
 
-![Untitled](https://github.com/dafthack/GraphRunner/assets/2296229/ee0b2e6c-42e0-43eb-9570-c68c17a7ed26)
+![Untitled](https://www.blackhillsinfosec.com/wp-content/uploads/2023/10/Untitled-18-1.png)
 
 
 #### Invoke-ImmersiveFileReader
@@ -73,7 +73,7 @@ OutFile        - File to output the results of the search to
 Invoke-SearchTeams -Tokens $tokens -SearchTerm "password" -ResultSize 100
 ```
 
-![Untitled](https://github.com/dafthack/GraphRunner/assets/2296229/236a9277-43a3-4e09-95e6-a9ff6b61140f)
+![Untitled](https://www.blackhillsinfosec.com/wp-content/uploads/2023/10/Untitled-13-1.png)
 
 
 #### Invoke-SearchUserAttributes
@@ -87,7 +87,7 @@ SearchTerm     - The term you want to search across user attributes
 Invoke-SearchUserAttributes -Tokens $tokens -SearchTerm "password"
 ```
 
-![image](https://github.com/dafthack/GraphRunner/assets/2296229/0b1a0ed2-5108-4b98-8208-32abc440f049)
+![image](https://www.blackhillsinfosec.com/wp-content/uploads/2023/10/Untitled-16-1.png)
 
 
 #### Get-Inbox
@@ -103,7 +103,7 @@ OutFile        - File to output the results to
 Get-Inbox -Tokens $tokens -userid deckard@tyrellcorporation.io -TotalMessages 50 -OutFile emails.csv
 ```
 
-![Untitled](https://github.com/dafthack/GraphRunner/assets/2296229/63438e06-b45e-4d9f-8e36-a6f8f3c825ea)
+![Untitled](https://www.blackhillsinfosec.com/wp-content/uploads/2023/10/Untitled-12-1.png)
 
 
 #### Get-TeamsChat
@@ -115,7 +115,7 @@ Tokens         - Pass the $tokens global variable after authenticating to this p
 ```PowerShell
 Get-TeamsChat -Tokens $tokens 
 ```
-![image](https://github.com/dafthack/GraphRunner/assets/2296229/3078d4dd-901c-46f5-b001-d880e3a6b220)
+![image](https://www.blackhillsinfosec.com/wp-content/uploads/2023/10/Untitled-14-1.png)
 
-![image](https://github.com/dafthack/GraphRunner/assets/2296229/c0bcb471-3c49-47ff-b185-be6d56d2b437)
+![image](https://www.blackhillsinfosec.com/wp-content/uploads/2023/10/Untitled-15-1.png)
 
