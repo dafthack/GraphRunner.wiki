@@ -25,5 +25,5 @@ Run with specific tests disabled
 Invoke-GraphRunner -Tokens $tokens -DisableRecon -DisableUsers -DisableGroups -DisableCAPS -DisableApps -DisableEmail -DisableTeams
 ```
 
-![image](https://github.com/dafthack/GraphRunner/assets/2296229/38e47f2c-f7c1-4b11-b508-b68e88817a0f)
+![image](https://www.blackhillsinfosec.com/wp-content/uploads/2023/10/Untitled-16-2.png)
 
