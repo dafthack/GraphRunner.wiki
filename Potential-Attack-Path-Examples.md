@@ -36,7 +36,7 @@ Guest users can be injected into groups too but your current user (Entra ID user
 
 If external sharing for a site is set to allow “Anyone” or “New and existing guests” access via external sharing then it may be possible to leverage a guest account for long term access to specific files.
 
-![Untitled](https://github.com/dafthack/GraphRunner/assets/2296229/54bdec65-8d59-42a0-ba58-a070752b46c3)
+![Untitled](https://www.blackhillsinfosec.com/wp-content/uploads/2023/10/Untitled-12-3.png)
 
 
 1. Invite guest user to tenant (Invoke-InviteGuest).
