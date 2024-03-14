@@ -14,6 +14,8 @@
 
     * [Supplemental Modules](https://github.com/dafthack/GraphRunner/wiki/Supplemental-Modules)
 
+    * [Team's Modules](https://github.com/dafthack/GraphRunner/wiki/Teams) 
+
   * [GraphRunnerGUI.html](https://github.com/dafthack/GraphRunner/wiki/GraphRunnerGUI.html)
 
     * [Getting Started](https://github.com/dafthack/GraphRunner/wiki/GraphRunnerGUI.html#getting-started)
