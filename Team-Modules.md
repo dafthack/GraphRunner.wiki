@@ -33,7 +33,7 @@ Teams           - The team name that the channel resides in
 ```PowerShell
 Get-ChannelUsersEnum -Tokens $tokens -Channel "ChannelName" -Teams "TeamName"
 ```
-![image](https://github.com/dafthack/GraphRunner/assets/15052743/e01a730c-03d2-46be-b7f3-a4ab279990e1)
+<img width="1266" alt="image" src="https://github.com/dafthack/GraphRunner/assets/15052743/3304db5e-a597-48fc-bac8-a90df6d9cda2">
 
 
 
@@ -48,7 +48,8 @@ Teams           - The team name that the channel resides in
 ```PowerShell
 Get-ChannelEmail -Tokens $tokens -Channel "ChannelName" -Teams "TeamsName"
 ```
-![image](https://github.com/dafthack/GraphRunner/assets/15052743/334d32a0-15ea-47fa-8c62-9228f1b2b598)
+<img width="1176" alt="image" src="https://github.com/dafthack/GraphRunner/assets/15052743/6f1749f3-6f8f-4325-8589-3733bcd4fc32">
+
 
 #### Get-Webhooks
 This module enumerates all accessible channels looking for any webhooks and their configuration information, including its the url.
@@ -76,7 +77,8 @@ ConnectorType  - The the type of connector to use for the webhook (IncomingWebho
 ```PowerShell
 Create-Webhook -Tokens $tokens -Channel "Channel Name" -Teams "TeamsName" -Name "Evil-Hook" -ConnectorType IncomingWebhook
 ```
-<img width="1792" alt="image" src="https://github.com/dafthack/GraphRunner/assets/15052743/2f707392-abb3-4379-ad39-06275fcd674e">
+<img width="1792" alt="image" src="https://github.com/dafthack/GraphRunner/assets/15052743/b6a9528f-95ae-46c5-83f8-45b472fa9d2e">
+
 
 #### Send-TeamsMessage
 This module sends a message using Microsoft Team's webhooks, without needing any authentication
