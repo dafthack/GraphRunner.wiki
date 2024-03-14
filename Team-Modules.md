@@ -28,7 +28,7 @@ This module enumerates a defined channel to see how many people are in a channel
 --OPTIONS--
 Tokens         - Pass the $tokens global variable after authenticating to this parameter
 Channel        - The channel name to enumerate 
-Team           - The team name that the channel resides in
+Teams           - The team name that the channel resides in
 ```
 ```PowerShell
 Get-ChannelUsersEnum -Tokens $tokens -Channel "ChannelName" -Teams "TeamName"
@@ -43,7 +43,7 @@ This module enumerates a defined channel for an email address and sets the sende
 --OPTIONS--
 Tokens         - Pass the $tokens global variable after authenticating to this parameter
 Channel        - The channel name to set or create the email address for
-Team           - The team name that the channel resides in
+Teams           - The team name that the channel resides in
 ```
 ```PowerShell
 Get-ChannelEmail -Tokens $tokens -Channel "ChannelName" -Teams "TeamsName"
@@ -69,12 +69,12 @@ This module creates a webhook in a defined channel and provides the URL.
 --OPTIONS--
 Tokens         - Pass the $tokens global variable after authenticating to this parameter
 Channel        - The channel name to create the webhook in
-Team           - The team name that the channel resides in
+Teams           - The team name that the channel resides in
 Name           - The name you want to call the created webhook
 ConnectorType  - The the type of connector to use for the webhook (IncomingWebhook, Jira , Jenkins, AzureDevOps)
 ```
 ```PowerShell
-Create-Webhook -Tokens $tokens -Channel "Channel Name" -Team "TeamsName" -Name "Evil-Hook" -ConnectorType IncomingWebhook
+Create-Webhook -Tokens $tokens -Channel "Channel Name" -Teams "TeamsName" -Name "Evil-Hook" -ConnectorType IncomingWebhook
 ```
 <img width="1792" alt="image" src="https://github.com/dafthack/GraphRunner/assets/15052743/2f707392-abb3-4379-ad39-06275fcd674e">
 
