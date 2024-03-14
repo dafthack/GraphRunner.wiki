@@ -1,5 +1,3 @@
-# Teams
-
 #### Get-TeamsChannels
 This module enumerates all accessible teams and the channels a user has access to. 
 ```
