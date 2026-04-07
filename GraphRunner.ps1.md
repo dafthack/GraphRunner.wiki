@@ -20,15 +20,17 @@ Import-Module .\GraphRunner.ps1
 [Recon & Enumeration Modules](https://github.com/dafthack/GraphRunner/wiki/Recon-&-Enumeration-Modules)
 
 * **Invoke-GraphRecon** - Performs general recon for org info, user settings, directory sync settings, etc
-* **Invoke-DumpCAPS** - Gets conditional access policies
-* **Invoke-DumpApps** - Gets app registrations and external enterprise apps along with consent and scope info
+* **Invoke-DumpCAPS** - Gets conditional access policies with Graph/beta/legacy fallback and optional full JSON export
+* **Invoke-DumpApps** - Gets app registrations, grants, resolved permissions, and optional full JSON export
 * **Get-AzureADUsers** - Gets user directory 
-* **Get-SecurityGroups** - Gets security groups and members
+* **Get-DirectoryRoles** - Gets activated directory roles and their members
+* **Get-SecurityGroups** - Gets all groups by default, or only security/M365 groups with switches
 * **Get-UpdatableGroups** - Gets groups that may be able to be modified by the current user
 * **Get-DynamicGroups** - Finds dynamic groups and displays membership rules
 * **Get-SharePointSiteURLs** - Gets a list of SharePoint site URLs visible to the current user
-* **Get-TenantID** - From an unauthenticated context retrieves a tenant ID associated with a domain
 * **Invoke-GraphOpenInboxFinder** - Checks each user’s inbox in a list to see if they are readable
+* **Find-PermissiveCalendars** - Finds calendars shared more permissively than free/busy visibility
+* **Check-FrontDoorWAF** - Audits Front Door WAF policies for RemoteAddr matching issues
 * **Get-TenantID** - Retrieves the tenant GUID from the domain name
 
 [Persistence Modules](https://github.com/dafthack/GraphRunner/wiki/Persistence-Modules)
@@ -37,6 +39,7 @@ Import-Module .\GraphRunner.ps1
 * **Invoke-SecurityGroupCloner** - Clones a security group while using an identical name and member list but can inject another user as well
 * **Invoke-InviteGuest** - Invites a guest user to the tenant
 * **Invoke-AddGroupMember** - Adds a member to a group
+* **Invoke-CreateInboxForwardingRule** - Creates an inbox forwarding rule that forwards matching emails to an email address
 
 [Pillage Modules](https://github.com/dafthack/GraphRunner/wiki/Pillage-Modules)
 
@@ -57,9 +60,11 @@ Import-Module .\GraphRunner.ps1
 * **Invoke-DeleteOAuthApp** - Delete an OAuth App
 * **Invoke-DeleteGroup** - Delete a group
 * **Invoke-RemoveGroupMember** - Module for removing users/members from groups
+* **Get-EntraIDGroupInfo** - Retrieves detailed information about Entra ID groups
 * **Invoke-DriveFileDownload** - Has the ability to download single files from SharePoint and OneDrive as the current user
 * **Invoke-CheckAccess** - Check if tokens are valid
 * **Invoke-HTTPServer** - A basic web server to use for accessing the emailviewer that is output from Invoke-SearchMailbox
 * **Invoke-BruteClientIDAccess** - Test different client_id's against MSGraph to determine permissions
 * **Invoke-ImportTokens** - Import tokens from other tools for use in GraphRunner
 * **Get-UserObjectID** - Retrieves an Object ID for a user
+* **Invoke-CreateCalendarEvent** - Creates a calendar event in the current user's mailbox
