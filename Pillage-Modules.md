@@ -8,6 +8,8 @@ Tokens         - Pass the $tokens global variable after authenticating to this p
 SearchTerm     - The term you want to search for in the mailbox
 MessageCount   - The amount of messages returned in the search results (default = 25)
 OutFile        - File to output a list of emails to
+DetectorName   - Custom label used when exporting results for detector-based workflows
+GraphRun       - Internal switch used by Invoke-GraphRunner to suppress interactive output
 PageResults    - Enables paging to page through results
 ```
 ```PowerShell
@@ -26,7 +28,13 @@ This module uses the Graph search API to search for specific terms in all ShareP
 Tokens         - Pass the $tokens global variable after authenticating to this parameter
 SearchTerm     - The term you want to search for. This accepts KQL queries so you can use terms like "filetype", "content", and more.
 ResultCount    - The amount of files returned in the search results (default = 25)
+DetectorName   - Custom label used when exporting results for detector-based workflows
+OutFile        - File to output a list of hits to
+ReportOnly     - Skip the interactive download prompt and only report findings
 PageResults    - Using paging it will return all possible results for a search term
+GraphRun       - Internal switch used by Invoke-GraphRunner to suppress interactive output
+Device         - Forge the user-agent as a specific device type
+Browser        - Forge the user-agent as a specific browser type
 ```
 ```PowerShell
 Invoke-SearchSharePointAndOneDrive -Tokens $tokens -SearchTerm 'password AND filetype:xlsx'
@@ -47,6 +55,21 @@ foreach($detect in $detector.Detectors){Invoke-SearchSharePointAndOneDrive  -Tok
 ![Untitled](https://www.blackhillsinfosec.com/wp-content/uploads/2023/10/Untitled-18-1.png)
 
 
+#### Invoke-DriveFileDownload
+This module downloads individual files from SharePoint or OneDrive using the `DriveID:ItemID` values returned by `Invoke-SearchSharePointAndOneDrive`.
+```
+--OPTIONS--
+Tokens         - Pass the $tokens global variable after authenticating to this parameter
+DriveItemIDs   - Combined value of the drive ID and item ID separated by a colon
+FileName       - The filename you want to save the file as
+Device         - Forge the user-agent as a specific device type
+Browser        - Forge the user-agent as a specific browser type
+```
+```PowerShell
+Invoke-DriveFileDownload -Tokens $tokens -FileName "Passwords.docx" -DriveItemIDs "b!wDDN4DNGFFufSAEEN8TO3FEfeD9gdE3fm2O_-kGSapywefT_je-ghthhilmtycsZ:01AVEVEP23EJ43DPEVEGEF7IZ6YEFEF222"
+```
+
+
 #### Invoke-ImmersiveFileReader
 Simple module to read a file with the immersive reader.
 ```
@@ -55,6 +78,8 @@ Tokens           - Pass the $tokens global variable after authenticating to this
 SharePointDomain - The target SharePoint domain. e.g. targetcompany.sharepoint.com
 DriveID          - The drive ID
 FileID           - The ID of the file to open
+Device           - Forge the user-agent as a specific device type
+Browser          - Forge the user-agent as a specific browser type
 ```
 ```PowerShell
 Invoke-ImmersiveFileReader -Tokens $tokens -SharePointDomain targetcompany.sharepoint.com -DriveID <drive ID> -FileID <FileID>
@@ -67,7 +92,9 @@ This module uses the Substrate search API to search for specific terms in Teams 
 Tokens         - Pass the $tokens global variable after authenticating to this parameter
 SearchTerm     - The term you want to search for in Teams messages
 ResultSize     - The amount of messages returned in the search results (default = 50)
+DetectorName   - Custom label used when exporting results for detector-based workflows
 OutFile        - File to output the results of the search to
+GraphRun       - Internal switch used by Invoke-GraphRunner to suppress interactive output
 ```
 ```PowerShell
 Invoke-SearchTeams -Tokens $tokens -SearchTerm "password" -ResultSize 100
@@ -118,4 +145,3 @@ Get-TeamsChat -Tokens $tokens
 ![image](https://www.blackhillsinfosec.com/wp-content/uploads/2023/10/Untitled-14-1.png)
 
 ![image](https://www.blackhillsinfosec.com/wp-content/uploads/2023/10/Untitled-15-1.png)
-
