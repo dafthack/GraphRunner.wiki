@@ -1,3 +1,5 @@
+## Team Modules
+
 #### Get-TeamsChannels
 This module enumerates all accessible teams and the channels a user has access to. 
 ```
@@ -15,7 +17,6 @@ This module enumerates all accessible teams and the channels looking for any ema
 ```
 --OPTIONS--
 Tokens         - Pass the $tokens global variable after authenticating to this parameter
-
 ```
 ```PowerShell
 Find-ChannelEmails -Tokens $tokens
@@ -28,7 +29,7 @@ This module enumerates a defined channel to see how many people are in a channel
 --OPTIONS--
 Tokens         - Pass the $tokens global variable after authenticating to this parameter
 Channel        - The channel name to enumerate 
-Teams           - The team name that the channel resides in
+Teams          - The team name that the channel resides in
 ```
 ```PowerShell
 Get-ChannelUsersEnum -Tokens $tokens -Channel "ChannelName" -Teams "TeamName"
@@ -38,12 +39,12 @@ Get-ChannelUsersEnum -Tokens $tokens -Channel "ChannelName" -Teams "TeamName"
 
 
 #### Get-ChannelEmail
-This module enumerates a defined channel for an email address and sets the sender type to Anyone. If there is no email address create one and sets the sender type to Anyone.
+This module enumerates a defined channel for an email address and sets the sender type to Anyone. If there is no email address, it creates one and sets the sender type to Anyone.
 ```
 --OPTIONS--
 Tokens         - Pass the $tokens global variable after authenticating to this parameter
 Channel        - The channel name to set or create the email address for
-Teams           - The team name that the channel resides in
+Teams          - The team name that the channel resides in
 ```
 ```PowerShell
 Get-ChannelEmail -Tokens $tokens -Channel "ChannelName" -Teams "TeamsName"
@@ -52,7 +53,7 @@ Get-ChannelEmail -Tokens $tokens -Channel "ChannelName" -Teams "TeamsName"
 
 
 #### Get-Webhooks
-This module enumerates all accessible channels looking for any webhooks and their configuration information, including its the url.
+This module enumerates all accessible channels looking for any webhooks and their configuration information, including the webhook URL.
 
 ```
 --OPTIONS--
@@ -70,9 +71,9 @@ This module creates a webhook in a defined channel and provides the URL.
 --OPTIONS--
 Tokens         - Pass the $tokens global variable after authenticating to this parameter
 Channel        - The channel name to create the webhook in
-Teams           - The team name that the channel resides in
+Teams          - The team name that the channel resides in
 Name           - The name you want to call the created webhook
-ConnectorType  - The the type of connector to use for the webhook (IncomingWebhook, Jira , Jenkins, AzureDevOps)
+ConnectorType  - The type of connector to use for the webhook (IncomingWebhook, Jira, Jenkins, AzureDevOps)
 ```
 ```PowerShell
 Create-Webhook -Tokens $tokens -Channel "Channel Name" -Teams "TeamsName" -Name "Evil-Hook" -ConnectorType IncomingWebhook
@@ -81,7 +82,7 @@ Create-Webhook -Tokens $tokens -Channel "Channel Name" -Teams "TeamsName" -Name 
 
 
 #### Send-TeamsMessage
-This module sends a message using Microsoft Team's webhooks, without needing any authentication
+This module sends a message using Microsoft Team's webhooks, without needing any authentication.
 
 ```
 --OPTIONS--
@@ -92,8 +93,9 @@ MessagecardFilePath - The full path to the message template file you want to sen
 Send-TeamsMessage -webhookUrl $url -MessagecardFilePath .\message.txt
 ```
 <img width="1258" alt="image" src="https://github.com/dafthack/GraphRunner/assets/15052743/1ca63a00-dfa4-47b1-9ed5-381845c5acb8">
+
 #### Get-TeamsApps
-This module enumerates all accessible Teams chat channel and grabs the URL for all installed apps in side each channel.
+This module enumerates all accessible Teams chat channels and grabs the URLs for all installed apps inside each channel.
 
 ```
 --OPTIONS--
